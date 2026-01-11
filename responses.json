@@ -1,0 +1,22 @@
+{
+  "hello": "Hello! This is a demo chatbot.",
+  "hi": "Hi there 👋",
+  "hey": "Hey! How can I help you?",
+  "good morning": "Good morning! Hope you're having a great day!",
+  "good afternoon": "Good afternoon! How's your day going?",
+  "good evening": "Good evening! How can I assist you?",
+  "help": "This chatbot is built to practice Git workflows. Try saying hello, asking about features, or saying goodbye!",
+  "what can you do": "I can respond to greetings, provide help, and chat about this demo project!",
+  "how are you": "I'm doing great! Thanks for asking. How are you?",
+  "what is this": "This is a demo chatbot project for practicing Git workflows and branch management.",
+  "features": "I'm a simple rule-based chatbot that responds to predefined messages.",
+  "about": "I'm a demo chatbot built to showcase backend response logic without complex AI.",
+  "thanks": "You're welcome! Happy to help!",
+  "thank you": "No problem! Glad I could assist you.",
+  "bye": "Goodbye! Have a nice day!",
+  "goodbye": "See you later! Take care!",
+  "see you": "See you soon! Have a great time!",
+  "exit": "Thanks for chatting! Goodbye!",
+  "quit": "Goodbye! Come back anytime!",
+  "unknown": "Sorry, I don't understand. Try saying 'help' to see what I can do!"
+}
